@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dominican Dream Travels | Dominican Republic Travel Agency</title>
+  <meta name="description" content="Dominican Dream Travels books flights, hotels, airport transfers, tours, and activities across the Dominican Republic." />
+  <style>
+    :root {
+      --navy: #071a38;
+      --blue: #0b63ce;
+      --sky: #5ed5ff;
+      --sand: #ffe7b8;
+      --coral: #ff6b4a;
+      --green: #18a86b;
+      --white: #ffffff;
+      --soft: #f6fbff;
+      --ink: #102033;
+      --muted: #5d6c7c;
+      --shadow: 0 24px 70px rgba(7, 26, 56, 0.18);
+      --radius: 28px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--soft);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -60px;
+      left: 18px;
+      background: var(--navy);
+      color: var(--white);
+      padding: 12px 16px;
+      border-radius: 12px;
+      z-index: 99;
+    }
+
+    .skip-link:focus {
+      top: 18px;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      width: min(1160px, calc(100% - 32px));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 12px 14px 12px 22px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 999px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 10px 40px rgba(7, 26, 56, 0.12);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      border-radius: 50%;
+      box-shadow: 0 12px 24px rgba(11, 99, 206, 0.28);
+      font-weight: 900;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #29445f;
+    }
+
+    .nav-links a {
+      padding: 10px 13px;
+      border-radius: 999px;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: #eaf6ff;
+      color: var(--blue);
+      outline: none;
+    }
+
+    .nav-cta,
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--coral), #ff9b59);
+      color: var(--white);
+      font-weight: 900;
+      box-shadow: 0 16px 28px rgba(255, 107, 74, 0.32);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .nav-cta:hover,
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px rgba(255, 107, 74, 0.4);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+      padding: 130px 20px 80px;
+      background:
+        linear-gradient(110deg, rgba(7, 26, 56, 0.9), rgba(7, 26, 56, 0.48), rgba(7, 26, 56, 0.08)),
+        url("https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=2200&q=85") center/cover;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -28% -10%;
+      height: 44%;
+      background: radial-gradient(circle at 50% 0%, rgba(94, 213, 255, 0.55), transparent 60%);
+      pointer-events: none;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(10px);
+      font-weight: 900;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    h1 {
+      max-width: 850px;
+      font-size: clamp(3.1rem, 8vw, 7.8rem);
+      line-height: 0.88;
+      letter-spacing: -0.08em;
+      margin-bottom: 22px;
+      text-wrap: balance;
+    }
+
+    .hero p {
+      max-width: 640px;
+      font-size: clamp(1.08rem, 2vw, 1.35rem);
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .ghost-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 12px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-radius: 999px;
+      color: var(--white);
+      font-weight: 900;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+    }
+
+    .booking-card {
+      align-self: end;
+      background: rgba(255, 255, 255, 0.93);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+    }
+
+    .booking-card h2 {
+      font-size: 1.5rem;
+      letter-spacing: -0.04em;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .booking-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .mini-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    label {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 46px;
+      border: 1px solid #d8e8f5;
+      border-radius: 16px;
+      padding: 12px 14px;
+      font: inherit;
+      background: #fafdff;
+      color: var(--ink);
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus,
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid rgba(94, 213, 255, 0.65);
+      outline-offset: 3px;
+    }
+
+    .section {
+      padding: 92px 0;
+    }
+
+    .section-header {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .kicker {
+      color: var(--blue);
+      font-weight: 950;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.82rem;
+    }
+
+    h2.section-title {
+      max-width: 820px;
+      font-size: clamp(2.1rem, 4.5vw, 4.2rem);
+      line-height: 1;
+      letter-spacing: -0.07em;
+      color: var(--navy);
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .stat-card,
+    .card,
+    .event-card,
+    .review,
+    .package-card {
+      background: var(--white);
+      border: 1px solid #e4f0f8;
+      border-radius: var(--radius);
+      box-shadow: 0 18px 50px rgba(7, 26, 56, 0.08);
+    }
+
+    .stat-card {
+      padding: 24px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .stat-card::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      right: -38px;
+      bottom: -50px;
+      border-radius: 50%;
+      background: rgba(94, 213, 255, 0.24);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: clamp(1.8rem, 4vw, 3.1rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      color: var(--navy);
+    }
+
+    .stat-card span {
+      display: block;
+      margin-top: 10px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .destination-card {
+      position: relative;
+      min-height: 430px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .destination-card img {
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+      filter: saturate(1.1) contrast(1.04);
+      transition: transform 0.55s ease;
+    }
+
+    .destination-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .destination-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 20%, rgba(7, 26, 56, 0.9));
+    }
+
+    .destination-content {
+      position: absolute;
+      inset: auto 0 0;
+      z-index: 1;
+      padding: 24px;
+    }
+
+    .destination-content h3 {
+      font-size: 1.45rem;
+      letter-spacing: -0.04em;
+      margin-bottom: 8px;
+    }
+
+    .destination-content p {
+      color: rgba(255, 255, 255, 0.86);
+      font-weight: 650;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .image-panel {
+      min-height: 620px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+      background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85") center/cover;
+    }
+
+    .image-panel .label {
+      position: absolute;
+      left: 24px;
+      bottom: 24px;
+      right: 24px;
+      padding: 18px;
+      border-radius: 22px;
+      color: var(--white);
+      background: rgba(7, 26, 56, 0.68);
+      backdrop-filter: blur(14px);
+      font-weight: 850;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 24px;
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      border-radius: 17px;
+      background: linear-gradient(135deg, #eaf8ff, #fff4df);
+      color: var(--blue);
+    }
+
+    .card h3,
+    .event-card h3,
+    .package-card h3 {
+      font-size: 1.28rem;
+      letter-spacing: -0.04em;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .card p,
+    .event-card p,
+    .package-card p,
+    .review p {
+      color: var(--muted);
+    }
+
+    .events {
+      background:
+        linear-gradient(180deg, #071a38, #09356e),
+        radial-gradient(circle at top right, rgba(94, 213, 255, 0.3), transparent 40%);
+      color: var(--white);
+    }
+
+    .events .section-title,
+    .events .section-lead {
+      color: var(--white);
+    }
+
+    .events .section-lead {
+      opacity: 0.82;
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .event-card {
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+      backdrop-filter: blur(14px);
+    }
+
+    .event-card h3,
+    .event-card p {
+      color: var(--white);
+    }
+
+    .date-pill {
+      display: inline-flex;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--navy);
+      background: var(--sand);
+      font-size: 0.82rem;
+      font-weight: 950;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .package-card {
+      overflow: hidden;
+    }
+
+    .package-card img {
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .package-body {
+      padding: 24px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 0;
+    }
+
+    .tag {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: #eaf6ff;
+      color: var(--blue);
+      font-weight: 900;
+      font-size: 0.78rem;
+    }
+
+    .holiday-band {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .holiday-card {
+      padding: 28px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, #fff7e6, #e8f9ff);
+      border: 1px solid #d7eefc;
+    }
+
+    .holiday-card strong {
+      display: block;
+      font-size: 1.6rem;
+      color: var(--navy);
+      letter-spacing: -0.04em;
+      margin-bottom: 6px;
+    }
+
+    .reviews {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .review {
+      padding: 24px;
+    }
+
+    .stars {
+      color: #ffb13b;
+      letter-spacing: 0.08em;
+      font-weight: 950;
+      margin-bottom: 14px;
+    }
+
+    .reviewer {
+      margin-top: 18px;
+      font-weight: 950;
+      color: var(--navy);
+    }
+
+    .contact {
+      background:
+        linear-gradient(120deg, rgba(7, 26, 56, 0.9), rgba(11, 99, 206, 0.74)),
+        url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85") center/cover;
+      color: var(--white);
+    }
+
+    .contact .section-title,
+    .contact .section-lead {
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .source-note {
+      margin-top: 28px;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.85rem;
+    }
+
+    footer {
+      padding: 28px 0;
+      color: #6a7b8b;
+      background: #06162e;
+    }
+
+    footer .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    footer a {
+      color: #b9e9ff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 980px) {
+      .navbar {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        transform: none;
+        left: 0;
+        border-radius: 0;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .hero-grid,
+      .split,
+      .contact-grid,
+      .stats,
+      .event-grid,
+      .packages,
+      .reviews,
+      .holiday-band {
+        grid-template-columns: 1fr;
+      }
+
+      .destination-grid,
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-cta {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 70px;
+      }
+
+      .destination-grid,
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .destination-card {
+        min-height: 360px;
+      }
+
+      .section {
+        padding: 68px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  
+    .page-hero { padding: 150px 0 70px; background: linear-gradient(120deg, rgba(7,26,56,.92), rgba(11,99,206,.72)), url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85") center/cover; color: var(--white); }
+    .page-hero h1 { font-size: clamp(2.7rem, 7vw, 6.2rem); }
+    .page-hero p { max-width: 760px; font-size: 1.15rem; color: rgba(255,255,255,.9); }
+    .button-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .link-card { display:block; padding:24px; background:var(--white); border:1px solid #e4f0f8; border-radius:var(--radius); box-shadow:0 18px 50px rgba(7,26,56,.08); transition:.2s ease; }
+    .link-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .active-nav { background:#eaf6ff; color:var(--blue); }
+    .credit-pill { display:inline-flex; margin-top:18px; padding:9px 13px; border-radius:999px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28); font-weight:900; }
+    .contact-card button { border:0; cursor:pointer; width:fit-content; }
+
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Dominican Dream Travels home">
+      <span class="brand-mark">DR</span>
+      <span>Dominican Dream Travels</span>
+    </a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="events.html">2026 Events</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="contact.html">Plan My Trip</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Dominican Republic travel agency</div>
+        <h1>Escape to the Dominican Republic.</h1>
+        <p>Dominican Dream Travels books your flights, hotels, transportation, tours, and activities so your Caribbean vacation feels smooth from airport arrival to sunset dinner.</p>
+        <div class="hero-actions">
+          <a class="button" href="packages.html">Explore packages</a>
+          <a class="ghost-button" href="https://www.youtube.com/results?search_query=Dominican+Republic+travel+guide" target="_blank" rel="noreferrer">Watch short travel videos</a>
+        </div>
+      </div>
+
+      <aside class="booking-card" aria-label="Trip quote form preview">
+        <h2>Build your island trip</h2>
+        <p>Choose what you need and our student travel agency will design a Dominican Republic itinerary.</p>
+        <form class="mini-form" action="contact.html">
+          <div class="field">
+            <label for="trip-type">Travel style</label>
+            <select id="trip-type" name="trip-type">
+              <option>Beach resort vacation</option>
+              <option>Culture and history tour</option>
+              <option>Adventure activities</option>
+              <option>Family package</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="service">Services needed</label>
+            <select id="service" name="service">
+              <option>Flights, hotels, travel, and activities</option>
+              <option>Hotels and airport transportation</option>
+              <option>Guided tours and activities</option>
+            </select>
+          </div>
+          <button class="button" type="submit" style="border:0;cursor:pointer;">Request a free quote</button>
+        </form>
+      </aside>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Basic content</div>
+          <h2 class="section-title">The Dominican Republic is built for unforgettable travel.</h2>
+          <p class="section-lead">The Dominican Republic combines turquoise beaches, mountain landscapes, music, historic cities, baseball culture, and warm Caribbean hospitality.</p>
+        </div>
+        <div class="stats">
+          <article class="stat-card">
+            <strong>11.6M</strong>
+            <span>Estimated population in 2026</span>
+          </article>
+          <article class="stat-card">
+            <strong>Santo Domingo</strong>
+            <span>Capital city and cultural heart</span>
+          </article>
+          <article class="stat-card">
+            <strong>4+</strong>
+            <span>Featured destinations and activity zones</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Tourist destinations</div>
+          <h2 class="section-title">Four Dominican Republic stops your travelers will remember.</h2>
+        </div>
+        <div class="destination-grid">
+          <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=85" alt="Luxury beach resort with palm trees and a clear blue pool" loading="lazy" />
+            <div class="destination-content">
+              <h3>Punta Cana</h3>
+              <p>All-inclusive resorts, white-sand beaches, snorkeling, catamaran cruises, and family activities.</p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1581793746485-04698e79a4e8?auto=format&fit=crop&w=900&q=85" alt="Historic colonial street with colorful buildings" loading="lazy" />
+            <div class="destination-content">
+              <h3>Santo Domingo Colonial Zone</h3>
+              <p>Historic streets, museums, plazas, local restaurants, and the oldest European city in the Americas.</p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Green tropical coastline and blue water" loading="lazy" />
+            <div class="destination-content">
+              <h3>Samaná</h3>
+              <p>Whale watching season, waterfalls, jungle roads, beach coves, and nature-focused adventures.</p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Ocean waves on a bright tropical coast" loading="lazy" />
+            <div class="destination-content">
+              <h3>Puerto Plata</h3>
+              <p>Cable car views, beaches, oceanfront resorts, Amber Cove, and active day trips.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container split">
+        <div class="image-panel" role="img" aria-label="Tropical Dominican Republic beach scene">
+          <div class="label">Dominican Dream Travels handles the hard parts so clients spend more time enjoying the Dominican Republic.</div>
+        </div>
+        <div>
+          <div class="section-header">
+            <div class="kicker">Travel agency services</div>
+            <h2 class="section-title">Real agency feel, full trip planning.</h2>
+            <p class="section-lead">Our Dominican Republic packages connect flights, hotels, ground travel, and activities into one clear plan.</p>
+          </div>
+          <div class="service-grid">
+            <article class="card">
+              <div class="icon" aria-hidden="true">✈</div>
+              <h3>Flight booking</h3>
+              <p>We compare routes into Punta Cana, Santo Domingo, Puerto Plata, and Samaná area airports.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">⌂</div>
+              <h3>Hotels and resorts</h3>
+              <p>Choose beachfront resorts, city hotels, family stays, or boutique escapes.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">↗</div>
+              <h3>Transportation</h3>
+              <p>Airport pickup, hotel transfers, private drivers, and safe route planning across the island.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">☼</div>
+              <h3>Activities</h3>
+              <p>Snorkeling, waterfall hikes, city tours, catamarans, museums, beaches, and food experiences.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events" id="events">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Special events in 2026</div>
+          <h2 class="section-title">Plan your Dominican Republic trip around culture, music, and sports.</h2>
+          <p class="section-lead">These events help travelers experience more than the beach.</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <span class="date-pill">February 2026</span>
+            <h3>La Vega Carnival</h3>
+            <p>A colorful Dominican Republic carnival with masks, music, dancing, parades, and traditional diablos cojuelos.</p>
+          </article>
+          <article class="event-card">
+            <span class="date-pill">March 6-15, 2026</span>
+            <h3>Festival Arawako</h3>
+            <p>A cultural festival celebrating Indigenous Caribbean identity, ancestral knowledge, music, community, and art.</p>
+          </article>
+          <article class="event-card">
+            <span class="date-pill">July 24-August 8, 2026</span>
+            <h3>Central American and Caribbean Games</h3>
+            <p>Santo Domingo hosts a major multi-sport event, bringing athletes and fans to the Dominican Republic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="holidays">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Holidays</div>
+          <h2 class="section-title">Travel during meaningful Dominican Republic holidays.</h2>
+          <p class="section-lead">Dominican Dream Travels helps guests plan around public holidays, airport crowds, hotel demand, and local celebrations.</p>
+        </div>
+        <div class="holiday-band">
+          <article class="holiday-card">
+            <strong>Independence Day</strong>
+            <p>February 27, 2026. A patriotic Dominican Republic holiday with flags, culture, and national pride.</p>
+          </article>
+          <article class="holiday-card">
+            <strong>Christmas Day</strong>
+            <p>December 25, 2026. A major holiday for family gatherings, food, music, resorts, and warm winter escapes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Featured packages</div>
+          <h2 class="section-title">Dominican Republic vacations with flights, hotels, travel, and activities.</h2>
+        </div>
+        <div class="packages">
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Calm beach with clear water and bright sand" loading="lazy" />
+            <div class="package-body">
+              <h3>Punta Cana Paradise</h3>
+              <p>Flight support, beachfront hotel, airport transfer, snorkeling trip, and catamaran sunset cruise.</p>
+              <div class="tag-list"><span class="tag">Beach</span><span class="tag">Resort</span><span class="tag">Family</span></div>
+            </div>
+          </article>
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=900&q=85" alt="Historic travel destination with detailed architecture" loading="lazy" />
+            <div class="package-body">
+              <h3>Santo Domingo Story</h3>
+              <p>City hotel, Colonial Zone walking tour, museum pass, Dominican food tasting, and local guide.</p>
+              <div class="tag-list"><span class="tag">History</span><span class="tag">Food</span><span class="tag">Culture</span></div>
+            </div>
+          </article>
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape with tropical greenery" loading="lazy" />
+            <div class="package-body">
+              <h3>Samaná Adventure</h3>
+              <p>Nature lodge, waterfall excursion, beach hopping, whale watching season planning, and private transport.</p>
+              <div class="tag-list"><span class="tag">Nature</span><span class="tag">Adventure</span><span class="tag">Tours</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="company">
+      <div class="container split">
+        <div>
+          <div class="section-header">
+            <div class="kicker">Travel company information</div>
+            <h2 class="section-title">A student-built agency with professional service.</h2>
+            <p class="section-lead">Dominican Dream Travels is a class travel agency project focused on helping people visit the Dominican Republic with confidence.</p>
+          </div>
+          <div class="card">
+            <h3>Company promise</h3>
+            <p>We help clients book Dominican Republic flights, hotels, transportation, tours, resort stays, and activities in one simple plan. Every itinerary is designed for comfort, safety, culture, and fun.</p>
+            <br />
+            <p><strong>Built by:</strong> Nicole Plass</p>
+            <p><strong>Agency:</strong> Dominican Dream Travels</p>
+            <p><strong>Specialty:</strong> Dominican Republic vacations and event-based travel.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Why book with us?</h3>
+          <p>The Dominican Republic has many travel choices. Dominican Dream Travels makes those choices easier by creating complete vacation plans.</p>
+          <br />
+          <p><strong>What we arrange:</strong></p>
+          <div class="tag-list">
+            <span class="tag">Flights</span>
+            <span class="tag">Hotels</span>
+            <span class="tag">Airport transfers</span>
+            <span class="tag">Guided tours</span>
+            <span class="tag">Beach activities</span>
+            <span class="tag">Festival travel</span>
+            <span class="tag">Resort packages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker">Client reviews</div>
+          <h2 class="section-title">Travelers love how easy the Dominican Republic feels with us.</h2>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“Dominican Dream Travels booked our flight, hotel, and Punta Cana excursions perfectly. We got more beach time and less stress.”</p>
+            <div class="reviewer">Maya R., family traveler</div>
+          </article>
+          <article class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“Our Santo Domingo tour was easy, safe, and fun. The Dominican Republic history part made the trip feel special.”</p>
+            <div class="reviewer">Jordan P., culture traveler</div>
+          </article>
+          <article class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“They matched us with hotels, transportation, and activities in Samaná. The waterfall day was the highlight.”</p>
+            <div class="reviewer">Ari L., adventure traveler</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-header">
+            <div class="kicker">Start your trip</div>
+            <h2 class="section-title">Your Dominican Republic vacation starts here.</h2>
+            <p class="section-lead">Tell Dominican Dream Travels your dates, budget, hotel style, and activities. We will build a travel plan with flights, hotels, transportation, and experiences.</p>
+          </div>
+          <p class="source-note">Free hosting recommendation: upload this single HTML file to GitHub Pages, Netlify, or Vercel. No paid add-ons needed.</p>
+        </div>
+        <form class="contact-card" action="mailto:dominicandreamtravels@example.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Traveler name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="destination-choice">Dream destination</label>
+            <select id="destination-choice" name="destination-choice">
+              <option>Punta Cana</option>
+              <option>Santo Domingo</option>
+              <option>Samaná</option>
+              <option>Puerto Plata</option>
+              <option>Help me choose</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Trip notes</label>
+            <textarea id="message" name="message" rows="4" placeholder="Flights, hotels, travel, activities, dates, and budget"></textarea>
+          </div>
+          <button class="button" type="submit">Email the agency</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Dominican Dream Travels. Built by Nicole Plass.</span>
+      <span>Sources: Worldometer, Dominican Republic holiday calendars, Festival Arawako, Dominican Republic Presidency, DR1.</span>
+    </div>
+  </footer>
+</body>
+</html>
